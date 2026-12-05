@@ -19,14 +19,14 @@
             "name": "سليمان",
             "role": "الحفيد",
             "themeIndex": 2,
-            "collapsed": true,
+            "collapsed": false,
             "children": [
               {
                 "id": "node-1796380678645-65",
                 "name": "عيسى",
                 "role": "ابن الحفيد",
                 "themeIndex": 3,
-                "collapsed": true,
+                "collapsed": false,
                 "children": [
                   {
                     "id": "node-1796380693619-209",
