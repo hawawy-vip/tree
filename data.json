@@ -383,7 +383,7 @@
                                                         "children": [
                                                           {
                                                             "id": "node-1796481460936-901",
-                                                            "name": "",
+                                                            "name": "ماجد",
                                                             "role": "الجيل الذكوري (15)",
                                                             "themeIndex": 3,
                                                             "collapsed": false,
@@ -397,7 +397,16 @@
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
                                                         "collapsed": false,
-                                                        "children": []
+                                                        "children": [
+                                                          {
+                                                            "id": "node-1796481468084-732",
+                                                            "name": "س",
+                                                            "role": "الجيل الذكوري (15)",
+                                                            "themeIndex": 3,
+                                                            "collapsed": false,
+                                                            "children": []
+                                                          }
+                                                        ]
                                                       },
                                                       {
                                                         "id": "node-1796481346879-927",
