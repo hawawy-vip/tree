@@ -12,91 +12,91 @@
         "name": "وعيل",
         "role": "الابن",
         "themeIndex": 1,
-        "collapsed": false,
+        "collapsed": true,
         "children": [
           {
             "id": "node-1796380666529-604",
             "name": "سليمان",
             "role": "الحفيد",
             "themeIndex": 2,
-            "collapsed": false,
+            "collapsed": true,
             "children": [
               {
                 "id": "node-1796380678645-65",
                 "name": "عيسى",
                 "role": "ابن الحفيد",
                 "themeIndex": 3,
-                "collapsed": false,
+                "collapsed": true,
                 "children": [
                   {
                     "id": "node-1796380693619-209",
                     "name": "درهم",
                     "role": "الجيل الذكوري (5)",
                     "themeIndex": 4,
-                    "collapsed": false,
+                    "collapsed": true,
                     "children": [
                       {
                         "id": "node-1796380699346-489",
                         "name": "رشيد",
                         "role": "الجيل الذكوري (6)",
                         "themeIndex": 3,
-                        "collapsed": false,
+                        "collapsed": true,
                         "children": [
                           {
                             "id": "node-1796380706230-283",
                             "name": "مرجع",
                             "role": "الجيل الذكوري (7)",
                             "themeIndex": 4,
-                            "collapsed": false,
+                            "collapsed": true,
                             "children": [
                               {
                                 "id": "node-1796380716648-160",
                                 "name": "محمد",
                                 "role": "الجيل الذكوري (8)",
                                 "themeIndex": 3,
-                                "collapsed": false,
+                                "collapsed": true,
                                 "children": [
                                   {
                                     "id": "node-1796380728416-82",
                                     "name": "علي",
                                     "role": "ال علي بن شعفة",
                                     "themeIndex": 4,
-                                    "collapsed": false,
+                                    "collapsed": true,
                                     "children": [
                                       {
                                         "id": "node-1796381241496-0-442",
                                         "name": "سعيد",
                                         "role": "ال سدره",
                                         "themeIndex": 2,
-                                        "collapsed": false,
+                                        "collapsed": true,
                                         "children": [
                                           {
                                             "id": "node-1796381241496-0-1-139",
                                             "name": "مهدي",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 3,
-                                            "collapsed": false,
+                                            "collapsed": true,
                                             "children": [
                                               {
                                                 "id": "node-1796381324388-204",
                                                 "name": "علي",
                                                 "role": "الجيل الذكوري (12)",
                                                 "themeIndex": 4,
-                                                "collapsed": false,
+                                                "collapsed": true,
                                                 "children": [
                                                   {
                                                     "id": "node-1796381337732-49",
                                                     "name": "مسفر ",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 3,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796381406393-113",
                                                         "name": "علي ",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796381429444-613",
@@ -113,7 +113,7 @@
                                                         "name": "هادي",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796381424877-10",
@@ -146,14 +146,14 @@
                                         "name": "مهدي",
                                         "role": "الجيل الذكوري (10)",
                                         "themeIndex": 1,
-                                        "collapsed": false,
+                                        "collapsed": true,
                                         "children": [
                                           {
                                             "id": "node-1796381241496-1-0-212",
                                             "name": "محمد ",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 0,
-                                            "collapsed": false,
+                                            "collapsed": true,
                                             "children": [
                                               {
                                                 "id": "node-1796381545975-362",
@@ -170,7 +170,7 @@
                                             "name": "سويد",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 3,
-                                            "collapsed": false,
+                                            "collapsed": true,
                                             "children": [
                                               {
                                                 "id": "node-1796381641540-607",
@@ -185,21 +185,21 @@
                                                 "name": "بطي",
                                                 "role": "الجيل الذكوري (12)",
                                                 "themeIndex": 4,
-                                                "collapsed": false,
+                                                "collapsed": true,
                                                 "children": [
                                                   {
                                                     "id": "node-1796381712018-51",
                                                     "name": "عايض",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 0,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796381938869-955",
                                                         "name": "محمد",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796381967220-234",
@@ -250,7 +250,7 @@
                                                     "name": "محمد",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 3,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796480589368-834",
@@ -265,7 +265,7 @@
                                                         "name": "عايض",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 0,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796480982900-561",
@@ -356,7 +356,7 @@
                                                     "name": "فهد",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 3,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796481342788-535",
@@ -371,7 +371,7 @@
                                                         "name": "عايض",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796481492027-202",
@@ -388,7 +388,7 @@
                                                         "name": "سعود",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796481460936-901",
@@ -413,7 +413,7 @@
                                                         "name": "مسفر",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796481468084-732",
@@ -430,7 +430,7 @@
                                                         "name": "خالد",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796481481058-879",
@@ -471,7 +471,7 @@
                                                         "name": "بطي",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796482617548-941",
@@ -538,7 +538,7 @@
                                                     "name": "هادي",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 3,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796481608865-815",
@@ -601,7 +601,7 @@
                                         "name": "محمد",
                                         "role": "الجيل الذكوري (10)",
                                         "themeIndex": 1,
-                                        "collapsed": false,
+                                        "collapsed": true,
                                         "children": [
                                           {
                                             "id": "node-1796381241496-2-0-731",
