@@ -33,7 +33,7 @@
                     "name": "درهم",
                     "role": "الجيل الذكوري (5)",
                     "themeIndex": 4,
-                    "collapsed": true,
+                    "collapsed": false,
                     "children": [
                       {
                         "id": "node-1796380699346-489",
