@@ -68,14 +68,14 @@
                                         "name": "سعيد",
                                         "role": "ال سدره",
                                         "themeIndex": 2,
-                                        "collapsed": true,
+                                        "collapsed": false,
                                         "children": [
                                           {
                                             "id": "node-1796381241496-0-1-139",
                                             "name": "مهدي",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 3,
-                                            "collapsed": true,
+                                            "collapsed": false,
                                             "children": [
                                               {
                                                 "id": "node-1796381324388-204",
