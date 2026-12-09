@@ -192,14 +192,14 @@
                                                     "name": "عايض",
                                                     "role": "الجيل الذكوري (13)",
                                                     "themeIndex": 0,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796381938869-955",
                                                         "name": "محمد",
                                                         "role": "الجيل الذكوري (14)",
                                                         "themeIndex": 4,
-                                                        "collapsed": false,
+                                                        "collapsed": true,
                                                         "children": [
                                                           {
                                                             "id": "node-1796381967220-234",
