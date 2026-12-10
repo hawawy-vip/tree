@@ -1065,7 +1065,17 @@
                                                                 "note": "",
                                                                 "themeIndex": 4,
                                                                 "collapsed": false,
-                                                                "children": []
+                                                                "children": [
+                                                                  {
+                                                                    "id": "node-1796915379709-867",
+                                                                    "name": "",
+                                                                    "role": "الجيل الذكوري (17)",
+                                                                    "note": "",
+                                                                    "themeIndex": 3,
+                                                                    "collapsed": false,
+                                                                    "children": []
+                                                                  }
+                                                                ]
                                                               },
                                                               {
                                                                 "id": "node-1796915202567-95",
