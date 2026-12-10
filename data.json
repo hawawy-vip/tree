@@ -790,8 +790,8 @@
                                                     "name": "مسفر",
                                                     "role": "الجيل الذكوري (13)",
                                                     "note": "",
-                                                    "themeIndex": 3,
-                                                    "collapsed": false,
+                                                    "themeIndex": 0,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796913933249-351",
