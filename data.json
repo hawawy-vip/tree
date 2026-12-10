@@ -642,8 +642,8 @@
                                                 "name": "محمد",
                                                 "role": "الجيل الذكوري (12)",
                                                 "note": "",
-                                                "themeIndex": 4,
-                                                "collapsed": false,
+                                                "themeIndex": 0,
+                                                "collapsed": true,
                                                 "children": [
                                                   {
                                                     "id": "node-1796913762086-123",
