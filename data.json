@@ -626,7 +626,7 @@
                                             "name": "هادي",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 3,
-                                            "collapsed": false,
+                                            "collapsed": true,
                                             "children": [
                                               {
                                                 "id": "node-1796913569144-857",
