@@ -1665,6 +1665,24 @@
             ]
           }
         ]
+      },
+      {
+        "id": "node-1796916570284-132",
+        "name": "",
+        "role": "الابن",
+        "note": "",
+        "themeIndex": 1,
+        "collapsed": false,
+        "children": []
+      },
+      {
+        "id": "node-1796916571647-701",
+        "name": "",
+        "role": "الابن",
+        "note": "",
+        "themeIndex": 1,
+        "collapsed": false,
+        "children": []
       }
     ]
   },
