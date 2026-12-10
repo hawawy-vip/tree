@@ -647,5 +647,5 @@
       }
     ]
   },
-  "treeShape": "compact"
+  "treeShape": "topdown"
 }
