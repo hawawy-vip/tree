@@ -651,7 +651,7 @@
                                                     "role": "الجيل الذكوري (13)",
                                                     "note": "",
                                                     "themeIndex": 0,
-                                                    "collapsed": false,
+                                                    "collapsed": true,
                                                     "children": [
                                                       {
                                                         "id": "node-1796913866920-280",
@@ -745,7 +745,7 @@
                                                     "role": "الجيل الذكوري (13)",
                                                     "note": "",
                                                     "themeIndex": 0,
-                                                    "collapsed": true,
+                                                    "collapsed": false,
                                                     "children": [
                                                       {
                                                         "id": "node-1796913821679-595",
