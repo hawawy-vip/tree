@@ -873,7 +873,7 @@
                                                             "role": "الجيل الذكوري (15)",
                                                             "note": "",
                                                             "themeIndex": 3,
-                                                            "collapsed": false,
+                                                            "collapsed": true,
                                                             "children": [
                                                               {
                                                                 "id": "node-1796916392841-324",
@@ -891,7 +891,7 @@
                                                             "name": "عبدالرحمن",
                                                             "role": "الجيل الذكوري (15)",
                                                             "note": "",
-                                                            "themeIndex": 3,
+                                                            "themeIndex": 0,
                                                             "collapsed": false,
                                                             "children": []
                                                           },
