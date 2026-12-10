@@ -651,8 +651,8 @@
                                                 "name": "مصلح",
                                                 "role": "الجيل الذكوري (12)",
                                                 "note": "",
-                                                "themeIndex": 4,
-                                                "collapsed": false,
+                                                "themeIndex": 0,
+                                                "collapsed": true,
                                                 "children": [
                                                   {
                                                     "id": "node-1796913626925-969",
