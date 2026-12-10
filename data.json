@@ -1655,6 +1655,24 @@
                                 ]
                               }
                             ]
+                          },
+                          {
+                            "id": "node-1796916870335-80",
+                            "name": "",
+                            "role": "الجيل الذكوري (7)",
+                            "note": "",
+                            "themeIndex": 4,
+                            "collapsed": false,
+                            "children": []
+                          },
+                          {
+                            "id": "node-1796916871304-382",
+                            "name": "",
+                            "role": "الجيل الذكوري (7)",
+                            "note": "",
+                            "themeIndex": 4,
+                            "collapsed": false,
+                            "children": []
                           }
                         ]
                       }
